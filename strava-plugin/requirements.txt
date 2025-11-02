@@ -1,0 +1,7 @@
+# Project runtime requirements
+requests==2.31.0
+svgwrite==1.4.3
+
+# Test/runtime tools
+pytest==7.4.0
+# Note: Blender provides its own Python and bpy module; run the Blender script using Blender's executable

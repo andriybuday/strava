@@ -1,0 +1,68 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pyc
+*.egg-info/
+*.egg
+*.log
+*.sqlite3
+*.db
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Jupyter and notebooks
+.ipynb_checkpoints/
+*.ipynb
+
+# VS Code
+.vscode/
+
+# macOS
+.DS_Store
+
+# Blender
+*.blend
+
+# Output and cache
+out/
+build/
+dist/
+*.svg
+*.stl
+*.obj
+
+# Secrets
+*.env
+.env*
+
+# System
+Thumbs.db
+
+# Test and coverage
+.coverage
+htmlcov/
+*.cover
+*.pyc
+.cache/
+
+# Misc
+*.bak
+*.tmp
+*.swp
+*.swo
+
+# Node
+node_modules/
+
+# Others
+*.zip
+*.tar.gz
+*.gz
+*.rar
+*.7z
